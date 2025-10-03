@@ -3,6 +3,7 @@
   "packageManager": "yarn@4.6.0",
   "type": "module",
   "devDependencies": {
+    "@types/debug": "^4.1.12",
     "debug": "^4.4.3",
     "typescript": "5.9.3"
   }

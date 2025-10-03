@@ -1,4 +1,4 @@
-import { curryPowder, curryFromTheInternet } from './picante.ts'
+import { __ as $, curryPowder, curryFromTheInternet } from './picante.ts'
 
 const mathematics = (a: number, b: number, c: number, d: string) => {
   console.log("A", a)
@@ -17,4 +17,4 @@ const test2 = curryFromTheInternet(mathematics)
 
 console.log('test 2', test2(2)(4, 6)("na"))
 console.log('test 1', test1(2)(4, 6)("na"))
-// console.log('test 2 with placeholders', test2(2)($, 6)(4)("na"))
+// console.log('test 1 with placeholders', test1(2)($, 6)(4)("na"))
