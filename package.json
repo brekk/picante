@@ -1,4 +1,9 @@
 {
   "name": "picante",
-  "packageManager": "yarn@4.6.0"
+  "packageManager": "yarn@4.6.0",
+  "type": "module",
+  "devDependencies": {
+    "debug": "^4.4.3",
+    "typescript": "5.9.3"
+  }
 }
